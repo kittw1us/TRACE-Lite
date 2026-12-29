@@ -1,4 +1,7 @@
 # SAYAT — TRACE Lite
+🚀 Live Demo
+Try SAYAT TRACE Lite: https://trace-lite-h8yrft4mrk44x65xzyeaaz.streamlit.app/
+The application allows users to upload CSV transaction data, detect suspicious operations, calculate risk scores, and visualize results.
 
 **Follow the money. Reveal the network. Protect the people.**
 
@@ -46,8 +49,3 @@ TRACE Lite — учебный прототип системы поддержки
 - Чаплина Антонина — Developer / Network Analyst: интерфейс, граф связей и визуализация.
 
 Все демонстрационные данные должны быть вымышленными. Не загружайте реальные банковские выгрузки, персональные данные, ИИН или номера карт.
-🚀 Live Demo
-
-Try SAYAT TRACE Lite: https://trace-lite-h8yrft4mrk44x65xzyeaaz.streamlit.app/
-
-The application allows users to upload CSV transaction data, detect suspicious operations, calculate risk scores, and visualize results.
